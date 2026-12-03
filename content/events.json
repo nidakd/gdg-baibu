@@ -1,5 +1,22 @@
 [
   {
+    "id": "137412",
+    "slug": "2026-12-05-quiz-night",
+    "title": "Quiz Night",
+    "startsAt": "2026-12-05T14:00:00+03:00",
+    "endsAt": "2026-12-05T17:00:00+03:00",
+    "format": "in-person",
+    "venue": "Standart Coffee / BOLU",
+    "summary": "Experience the excitement at the Tech Quiz & Networking Night! Challenge your tech knowledge, connect with students and enthusiasts, and expand your network in a fun, friendly setting. It's a perfect chance to make new friends and share ideas. Bring your friends for an unforgettable evening. Sign up now to ensure your spot!",
+    "descriptionHtml": "Join us for a lively evening at our Tech Quiz &amp; Networking Night! Test your tech knowledge with a fun quiz while bonding with fellow students and tech enthusiasts. This is a fantastic opportunity to meet new friends, share ideas, and expand your network. Don't miss out on the fun—bring your friends and let's make it a night to remember! Sign up now to secure your spot.",
+    "coverUrl": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_lhboKBf",
+    "tags": [],
+    "speakers": [],
+    "photos": [],
+    "sourceUrl": "https://gdg.community.dev/events/details/google-gdg-on-campus-bolu-abant-izzet-baysal-university-bolu-turkiye-presents-quiz-night/",
+    "coverAspect": 1
+  },
+  {
     "id": "135129",
     "slug": "2026-11-12-zcash",
     "title": "Zcash",
