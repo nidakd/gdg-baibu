@@ -7,7 +7,7 @@ $ gdg init --campus aibu
 ✓ build  ✓ learn  ✓ ship
 ```
 
-- Etkinlikler, kayıt ve QR ile yoklama
+- Etkinlikler ve etkinlik kaydı
 - Üyelik başvuruları
 - Proje vitrini ve atölye kaynakları
 - Duyurular
@@ -15,7 +15,7 @@ $ gdg init --campus aibu
 
 ## Teknolojiler
 
-Next.js · TypeScript · Tailwind CSS · GSAP / Framer Motion · Supabase · Vercel
+Next.js · TypeScript · Tailwind CSS · Lenis · Supabase · Vercel
 
 ## Geliştirme
 
