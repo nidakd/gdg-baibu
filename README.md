@@ -1,21 +1,34 @@
 # GDG on Campus AİBÜ
 
-Bolu Abant İzzet Baysal Üniversitesi Google Developer Group topluluğunun web sitesi ve yönetim paneli: biz kimiz, ne yapıyoruz, ekibimiz ve etkinliklerimiz.
+Bolu Abant İzzet Baysal Üniversitesi Google Developer Group topluluğunun web sitesi ve yönetim paneli.
 
-```text
-$ gdg init --campus aibu
-✓ build  ✓ learn  ✓ ship
-```
+**Canlı:** https://gdgoncampusaibu.vercel.app
 
-- Etkinlikler ve etkinlik kaydı
-- Üyelik başvuruları
-- Proje vitrini ve atölye kaynakları
-- Duyurular
-- Core team için yönetici paneli
+## Neler var
+
+**Site**
+
+- Topluluk tanıtımı, ekip ve üye profilleri
+- 2024'ten bu yana tüm etkinlikler; GDG Community'den 3 saatte bir otomatik eşitlenir
+- Etkinlik kaydı (GDG Community'de ya da sitedeki formla)
+- Core team başvuru formu ve iletişim formu
+- Duyurular, projeler ve kaynaklar
+- Açık/koyu tema, telefona uygun tasarım, KVKK aydınlatma metni
+
+**Yönetim paneli** (core team için)
+
+- Şifresiz giriş: bağlantı e-postayla gelir, başka cihazdan da onaylanabilir
+- Başvurular, mesajlar ve etkinlik kayıtları
+- Etkinlik oluşturma, koordinatör atama ve dönem bazlı etkinlik özeti
+- Ekip, içerik ve site ayarları
+- Kullanıcı yönetimi ve değişiklik geçmişi
 
 ## Teknolojiler
 
-Next.js · TypeScript · Tailwind CSS · Lenis · Supabase · Vercel
+Next.js · TypeScript · Tailwind CSS · Supabase (Postgres, Auth, Storage) · Vercel
+
+Veritabanındaki her tablo satır düzeyinde güvenlikle (RLS) korunur. Formlar Vercel BotID ile
+bot trafiğine karşı korunur.
 
 ## Geliştirme
 
@@ -23,48 +36,36 @@ Node.js 20.9 veya üzeri gerekir.
 
 ```bash
 npm install
+cp .env.example .env.local
 npm run dev
 ```
 
-Site http://localhost:3000 adresinde açılır.
+Site http://localhost:3000 adresinde açılır. Gerekli ortam değişkenleri `.env.example` içinde
+açıklanmıştır.
 
-| Komut                 | Ne yapar                                             |
-| --------------------- | ---------------------------------------------------- |
-| `npm run dev`         | Geliştirme sunucusu                                  |
-| `npm run build`       | Üretim derlemesi                                     |
-| `npm run check`       | Lint, tip kontrolü ve format kontrolü                |
-| `npm run format`      | Kodu Prettier ile biçimlendirir                      |
-| `npm run sync:events` | Etkinlikleri GDG Community sayfasından yeniden çeker |
+| Komut                 | Ne yapar                                     |
+| --------------------- | -------------------------------------------- |
+| `npm run dev`         | Geliştirme sunucusu                          |
+| `npm run build`       | Üretim derlemesi                             |
+| `npm run check`       | Lint, tip ve format kontrolü                 |
+| `npm run format`      | Kodu Prettier ile biçimlendirir              |
+| `npm run sync:events` | Etkinlikleri GDG Community'den yeniden çeker |
 
 ## Klasör yapısı
 
 ```text
-content/              Başlangıç içeriği (JSON)
-  site.json           Topluluk adı, tanıtım, sosyal linkler
-  team.json           Ekipler ve core team üyeleri
-  events.json         Etkinlikler (npm run sync:events ile üretilir)
-public/brand/         Logo dosyaları
-scripts/              Yardımcı scriptler (içerik senkronu)
-src/
-  app/                Sayfalar ve route'lar; favicon ve ikonlar
-  components/
-    brand/            Logo ve logodan türetilen dekoratif şekiller
-    events/           Etkinlik kartları
-    fun/              Eğlenceli bölüm geçişleri (dinozor oyunu, kayan şerit)
-    layout/           Header, footer gibi sayfa iskeleti parçaları
-    motion/           Yumuşak kaydırma, kaydırınca belirme, "hareketi azalt" desteği
-    sections/         Birden fazla sayfada kullanılan bölümler (rakamlar, odak alanları)
-    team/             Avatar ve üye kartları
-    ui/               Genel arayüz parçaları (buton, kart, terminal, etiket)
-  lib/                Veri okuma ve yardımcı fonksiyonlar
-  styles/             Global CSS, tema token'ları, fontlar
-supabase/migrations/  Veritabanı şeması
-vercel.json           Sunucu bölgesi: fra1 (Frankfurt, Supabase ile aynı yer)
+content/              Başlangıç içeriği (site, ekip, etkinlikler)
+public/               Logo ve görseller
+scripts/              Etkinlik senkronu
+src/app/(site)/       Herkese açık sayfalar
+src/app/panel/        Yönetim paneli
+src/components/       Ortak bileşenler
+src/lib/              Veri okuma, Supabase, e-posta ve form kontrolleri
+supabase/migrations/  Veritabanı şeması ve güvenlik kuralları
 ```
 
-Kurallar:
+## Lisans
 
-- `src/app/` içinde sadece route dosyaları (`page.tsx`, `layout.tsx`, ...) ve Next.js'in
-  beklediği özel dosyalar durur; bileşenler `src/components/` altına gider.
-- Bir bileşen tek bir sayfaya aitse o sayfanın klasöründe `_components/` altında durabilir.
-- Görseller `public/` altında konusuna göre klasörlenir (`brand/`, `events/`, `team/`).
+Kod ve tasarım Hasibe Nida Akdoğan'a aittir; topluluk siteyi kendi faaliyetleri için kullanabilir.
+GDG adı ve logoları Google'a, içerik ve fotoğraflar topluluğa aittir. Ayrıntılar için
+[LICENSE](LICENSE).
