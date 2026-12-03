@@ -29,7 +29,7 @@ export default async function SiteSettings({ searchParams }: PageProps<"/panel/a
         <h1 className="text-3xl font-bold tracking-tight">Site ayarları</h1>
         <p className="max-w-prose text-fg-muted">
           Ana sayfa ve hakkımızdaki tanıtım metni, sosyal bağlantılar. Bir alanı boşaltırsan
-          varsayılan metne döner. Topluluk üye sayısı GDG Community&apos;den her pazartesi
+          varsayılan metne döner. Topluluk üye sayısı GDG Community&apos;den 3 saatte bir
           kendiliğinden güncellenir; başvuru dönemi Başvurular sayfasında.
         </p>
       </header>

@@ -13,10 +13,9 @@ export default async function NewEvent() {
       </Link>
       <h1 className="text-3xl font-bold tracking-tight">Yeni etkinlik</h1>
       <p className="max-w-prose text-fg-muted">
-        GDG Community&apos;de olan etkinlikler her pazartesi kendiliğinden gelir; burayı sadece
-        orada olmayan etkinlikler (atölye, iç toplantı vb.) için kullan. Kayıt varsayılan olarak
-        sitedeki formla alınır, etkinlik kaydedilince &quot;Kayıt&quot; sayfasından
-        değiştirilebilir.
+        GDG Community&apos;de olan etkinlikler 3 saatte bir kendiliğinden gelir; burayı sadece orada
+        olmayan etkinlikler (atölye, iç toplantı vb.) için kullan. Kayıt varsayılan olarak sitedeki
+        formla alınır, etkinlik kaydedilince &quot;Kayıt&quot; sayfasından değiştirilebilir.
       </p>
       <EventForm
         event={{

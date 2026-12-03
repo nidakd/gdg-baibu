@@ -40,7 +40,7 @@ export default async function Guide() {
 
       <Topic title="Etkinlikler" href="/panel/etkinlikler">
         <p>
-          GDG Community&apos;deki etkinlikler her pazartesi kendiliğinden gelir; onları orada
+          GDG Community&apos;deki etkinlikler 3 saatte bir kendiliğinden gelir; onları orada
           düzenle. Orada olmayan etkinlik (atölye, iç toplantı) için <em>+ Yeni etkinlik</em>:
           taslak kaydet, hazır olunca <em>Sitede yayınla</em>yı işaretle.
         </p>

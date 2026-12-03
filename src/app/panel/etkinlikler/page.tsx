@@ -123,7 +123,7 @@ export default async function Events({ searchParams }: PageProps<"/panel/etkinli
         <div className="space-y-2">
           <h1 className="text-3xl font-bold tracking-tight">Etkinlikler</h1>
           <p className="max-w-prose text-fg-muted">
-            GDG Community&apos;deki etkinlikler her pazartesi eşitlenir; orada olmayanları buradan
+            GDG Community&apos;deki etkinlikler 3 saatte bir eşitlenir; orada olmayanları buradan
             ekle. Koordinatörler sadece panelde görünür; kayıt ayarı ve katılımcılar
             &quot;Kayıt&quot;ta.
           </p>
