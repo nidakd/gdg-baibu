@@ -1,4 +1,4 @@
-# Haftalık senkron: GDG Community'deki etkinlikleri ve topluluk üye sayısını çeker
+# Senkron (3 saatte bir): GDG Community'deki etkinlikleri ve topluluk üye sayısını çeker
 # (npm run sync:events). Değişiklik varsa main'e commit atar; Vercel siteyi otomatik yeniden yayınlar.
 # Elle çalıştırmak için: GitHub → Actions → "Etkinlikleri senkronla" → Run workflow.
 
@@ -6,8 +6,10 @@ name: Etkinlikleri senkronla
 
 on:
   schedule:
-    # Her pazartesi 06:00 UTC (Türkiye saatiyle 09:00)
-    - cron: "0 6 * * 1"
+    # 3 saatte bir (UTC 00, 03, … 21 = Türkiye saatiyle 03, 06, … 24). Değişiklik yoksa commit
+    # atılmaz, site yeniden yayınlanmaz; yani sık çalışması bir şey bozmaz. GitHub zamanlanmış
+    # işleri yoğunlukta birkaç dakika geciktirebilir.
+    - cron: "0 */3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -43,5 +45,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/events.json content/site.json
-          git commit -m "chore: haftalık etkinlik ve üye sayısı senkronu"
+          git commit -m "chore: etkinlik ve üye sayısı senkronu"
           git push

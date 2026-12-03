@@ -58,6 +58,8 @@ src/
     ui/               Genel arayüz parçaları (buton, kart, terminal, etiket)
   lib/                Veri okuma ve yardımcı fonksiyonlar
   styles/             Global CSS, tema token'ları, fontlar
+supabase/migrations/  Veritabanı şeması
+vercel.json           Sunucu bölgesi: fra1 (Frankfurt, Supabase ile aynı yer)
 ```
 
 Kurallar:

@@ -13,7 +13,7 @@ import { FooterNamesGate } from "./footer-names-gate";
 // Kişisel marka adı bulununca sadece burası değişir.
 export const AUTHOR = { name: "Nida Akdoğan", url: "https://nidaakdogan.vercel.app" };
 
-// Yayın sırasında hesaplanır; haftalık senkron siteyi yeniden yayınladığı için yıl güncel kalır
+// Yayın sırasında hesaplanır; düzenli senkron siteyi yeniden yayınladığı için yıl güncel kalır
 const YEAR = new Date().getFullYear();
 
 type FooterLink = { label: string; href: string };

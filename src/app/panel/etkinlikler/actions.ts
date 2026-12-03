@@ -161,6 +161,8 @@ export async function deleteEvent(form: FormData) {
   if (user.role !== "admin") redirect(`/panel/etkinlikler/duzenle?id=${id}`);
   const { error } = await supabase.from("site_events").delete().eq("id", id);
   if (error) console.error("[panel] etkinlik silinemedi", error.code);
+  // Koordinatörler etkinliğe yabancı anahtarla bağlı değil (GDG id'leri de aynı sütunda); elle temizlenir
+  else await supabase.from("event_coordinators").delete().eq("event_id", id);
   updateTag(EVENTS_CACHE_TAG);
   redirect("/panel/etkinlikler");
 }
