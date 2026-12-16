@@ -1,5 +1,25 @@
 [
   {
+    "id": "138127",
+    "slug": "2026-12-18-git-101-first-commit",
+    "title": "Git'101 : First Commit",
+    "startsAt": "2026-12-18T14:00:00+03:00",
+    "endsAt": "2026-12-18T16:30:00+03:00",
+    "format": "in-person",
+    "venue": "Bolu Abant İzzet Baysal Üniversitesi Mühendislik Fakültesi",
+    "summary": "Join the GitHub Workshop for beginners and learn essential skills in version control, repository management, and collaboration. Ideal for students and aspiring developers, it's your gateway to mastering open-source development. Reserve your spot today!",
+    "descriptionHtml": "Join us for an engaging GitHub Workshop tailored for beginners! Learn the essentials of version control, repository management, and collaboration with GitHub. Perfect for students and aspiring developers. Reserve your spot now and take the first step towards mastering open-source development!",
+    "coverUrl": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_72qDaSN",
+    "tags": [
+      "Networking",
+      "Workshop / hands-on session"
+    ],
+    "speakers": [],
+    "photos": [],
+    "sourceUrl": "https://gdg.community.dev/events/details/google-gdg-on-campus-bolu-abant-izzet-baysal-university-bolu-turkiye-presents-git101-first-commit/",
+    "coverAspect": 1
+  },
+  {
     "id": "137412",
     "slug": "2026-12-05-quiz-night",
     "title": "Quiz Night",
