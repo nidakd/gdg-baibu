@@ -330,7 +330,7 @@
     "venue": "Aibü Kongre Mer.",
     "summary": "We invite you to an exciting cybersecurity festival at Bolu Abant İzzet Baysal University! Hosted by BAIBUSEC, the 'CYBE...",
     "descriptionHtml": "<p>We invite you to an exciting cybersecurity festival at Bolu Abant İzzet Baysal University! Hosted by BAIBUSEC, the 'CYBERFIRST' is proudly supported by GDG on Campus. We welcome everyone interested in the cyber realm to join our event. Not only will you gain insight into modern cyber threats, but you'll also have the opportunity to network and meet experts in the field. This fantastic day allows you to expand your knowledge and make significant strides in your career. </p>",
-    "coverUrl": "https://res.cloudinary.com/startup-grind/image/upload/e_trim/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Ob7UN2a",
+    "coverUrl": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Ob7UN2a",
     "tags": [
       "Career Development",
       "Community Building",
@@ -340,7 +340,7 @@
     "speakers": [],
     "photos": [],
     "sourceUrl": "https://gdg.community.dev/events/details/google-gdg-on-campus-bolu-abant-izzet-baysal-university-bolu-turkiye-presents-cyberfirst-day-1/",
-    "coverAspect": 1.036
+    "coverAspect": null
   },
   {
     "id": "123744",
